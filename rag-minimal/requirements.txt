@@ -1,0 +1,6 @@
+agno[milvusdb,mysql]>=2.5.0
+pymilvus>=2.5.10
+python-dotenv
+openai
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
